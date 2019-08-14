@@ -3,6 +3,9 @@
 ## Daten am PC zusammenführen
 FIXME gpxlab anleitung, wie man es benutzt; auf Unterseite.
 
+## Diagramme erzeugen
+FIXME extra anleitung?
+
 ## Wichtig
 Da es unwahrscheinlich ist, dass der Rückspiegel eines Autos bei der Abstandsmessung erfasst wird, muss dieser noch manuell vom Abstand abgezogen werden. Da jedes Fahrzeug andere Rückspiegel hat, kann man das leider nicht als statischen Wert hinterlegen.
 

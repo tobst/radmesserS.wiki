@@ -7,6 +7,8 @@
 * Aktivität starten.
 * Am Ende die Aktivität stoppen und das Ergebnis speichern.
 
+Siehe auch [Rohdaten](https://github.com/tobst/radmesserS/wiki/Rohdaten-(de)).
+
 ## Synchronisation der Zeiten
 Wenn die Synchronisation der Zeit auf Smartphone und Kamera nicht ganz passt, dann kann man sich auch eines Tricks bedienen: Zum Synchronisieren eine Uhr-App auf dem Smartphone starten und mit der Kamera filmen. Dann sieht man den Unterschied und kann diesen dann bei der Betrachtung der gpx-Daten einbeziehen.
 

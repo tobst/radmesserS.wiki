@@ -1,6 +1,11 @@
 # Aufzeichnung der Daten
 
-RadmesserS einschalten, RunnerUp starten, abwarten, dass sich RunnerUp mit dem RadmesserS verbindet, auf GPS-Fix warten und Aktivität starten. Am Ende die Aktivität stoppen und das Ergebnis speichern.
+* RadmesserS einschalten
+* RunnerUp starten
+* abwarten, dass sich RunnerUp mit dem RadmesserS verbindet
+* auf GPS-Fix warten
+* Aktivität starten.
+* Am Ende die Aktivität stoppen und das Ergebnis speichern.
 
 ## Synchronisation der Zeiten
 Wenn die Synchronisation der Zeit auf Smartphone und Kamera nicht ganz passt, dann kann man sich auch eines Tricks bedienen: Zum Synchronisieren eine Uhr-App auf dem Smartphone starten und mit der Kamera filmen. Dann sieht man den Unterschied und kann diesen dann bei der Betrachtung der gpx-Daten einbeziehen.

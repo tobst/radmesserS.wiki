@@ -10,6 +10,7 @@ FIXME Bilder einfügen
 * [Analysis]
 * [Raw data]
 * [Known problems]
+* [FAQ]
 
 ## Deutsch
 * [Aufbau und Funktion](https://github.com/tobst/radmesserS/wiki/Aufbau-und-Funktion-(de))
@@ -18,7 +19,7 @@ FIXME Bilder einfügen
 * [Auswertung](https://github.com/tobst/radmesserS/wiki/Auswertung-der-Daten-(de))
 * [Was die Rohdaten enthalten](https://github.com/tobst/radmesserS/wiki/Rohdaten-(de))
 * [Bekannte Probleme](https://github.com/tobst/radmesserS/wiki/Bekannte-Probleme-(de))
-
+* [FAQ (oft gestellte Fragen)](https://github.com/tobst/radmesserS/wiki/FAQ-(de))
 
 ![](https://github.com/tobst/radmesserS/blob/master/Pictures/20190714_234533.jpg)
 ![](https://github.com/tobst/radmesserS/blob/master/Pictures/20190716_210239.jpg)

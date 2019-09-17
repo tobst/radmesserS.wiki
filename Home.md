@@ -17,6 +17,7 @@ FIXME Bilder einfügen
 * [Einrichtung des RadmesserS](https://github.com/tobst/radmesserS/wiki/Einrichtung-(de))
 * [Messungen aufnehmen](https://github.com/tobst/radmesserS/wiki/Aufnehmen-(de))
 * [Auswertung](https://github.com/tobst/radmesserS/wiki/Auswertung-der-Daten-(de))
+  * [GPX Lab](https://github.com/tobst/radmesserS/wiki/GPXLab-(de))
 * [Was die Rohdaten enthalten](https://github.com/tobst/radmesserS/wiki/Rohdaten-(de))
 * [Bekannte Probleme](https://github.com/tobst/radmesserS/wiki/Bekannte-Probleme-(de))
 * [FAQ (oft gestellte Fragen)](https://github.com/tobst/radmesserS/wiki/FAQ-(de))

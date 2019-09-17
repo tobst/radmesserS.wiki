@@ -7,11 +7,11 @@ Mit der App [BLE Scanner](https://play.google.com/store/apps/details?id=com.macd
 
   * Connect drücken beim "Polar H7 xxxxxx"-Gerät -> Ganz unten "Custom Service" öffnen -> Bei "Custom Characteristic" auf das "W" drücken. Wert in Zentimetern eingeben und OK drücken. Der Wert ist nun im Radmesser eingespeichert und die App kann wieder deinstalliert werden.
 
-[](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_1.jpg)
-[](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_2.jpg)
-[](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_3.jpg)
-[](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_4.jpg)
-[](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_5.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_1.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_2.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_3.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_4.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_5.jpg)
 
 ## Befestigung am Fahrrad
 
@@ -38,13 +38,16 @@ Mit der App [RunnerUp](https://play.google.com/store/apps/details?id=org.runneru
 Bei Smartphones von Samsung darf nicht der Batterie-Sparmodus aktiviert sein, weil dann kein GPS verfügbar ist, sobald das Display länger als ein paar Minuten aus ist. Bei anderen Smartphones könnte das ähnlich sein.
 </WRAP>
 
-{{:verkehr:projekte:abstandsmesser:runnerup_1.jpg?100|}} {{:verkehr:projekte:abstandsmesser:runnerup_2.jpg?100|}} {{:verkehr:projekte:abstandsmesser:runnerup_3.jpg?100|}}
-
-{{:verkehr:projekte:abstandsmesser:runnerup_4.jpg?100|}} {{:verkehr:projekte:abstandsmesser:runnerup_5.jpg?100|}} {{:verkehr:projekte:abstandsmesser:runnerup_6.jpg?100|}}
-
-{{:verkehr:projekte:abstandsmesser:runnerup_7.jpg?100|}} {{:verkehr:projekte:abstandsmesser:runnerup_8.jpg?100|}} {{:verkehr:projekte:abstandsmesser:runnerup_9.jpg?100|}}
-
-{{:verkehr:projekte:abstandsmesser:runnerup_10.jpg?100|}}
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_1.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_2.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_3.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_4.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_5.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_6.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_7.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_8.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_9.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_10.jpg)
 
 ### Export der Daten
 
@@ -52,8 +55,16 @@ In RunnerUp auf "History" drücken, die Aktivität auswählen mit einem Druck un
 
 Alternativ lässt sich RunnerUp auch so konfigurieren, dass automatisch alle aufgezeichneten Tracks in ein Verzeichnis auf dem Smartphone abgelegt werden. Dann ist keine Interaktion notwendig. Dies bietet sich an, wenn man z. B. Syncthing nutzt, um Daten zwischen Smartphone und PC zu synchronisieren.
 
-Zum Einrichten öffnet man die "Settings", drückt dann auf "Accounts" und drückt den "Connect"-Knopf rechts des kleinen Verzeichnis-Symbols an.\\ {{:verkehr:projekte:abstandsmesser:runnerup_automatisch_in_ein_verzeichnis_speichern_1.jpg?100|}}
+Zum Einrichten öffnet man die "Settings", drückt dann auf "Accounts" und drückt den "Connect"-Knopf rechts des kleinen Verzeichnis-Symbols an.
 
-Dann wählt man das Zielverzeichnis aus und stellt als Format "GPX" ein.\\ {{:verkehr:projekte:abstandsmesser:runnerup_automatisch_in_ein_verzeichnis_speichern_2.jpg?100|}}
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/export/runnerup_export_to_directory_1.jpg)
 
-Dann aktiviert man "Automatic Upload" und drückt dann "OK".\\ {{:verkehr:projekte:abstandsmesser:runnerup_automatisch_in_ein_verzeichnis_speichern_3.jpg?100|}}\\ {{:verkehr:projekte:abstandsmesser:runnerup_automatisch_in_ein_verzeichnis_speichern_4.jpg?100|}}
+Dann wählt man das Zielverzeichnis aus und stellt als Format "GPX" ein.
+
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/export/runnerup_export_to_directory_2.jpg)
+
+Dann aktiviert man "Automatic Upload" und drückt dann "OK".
+
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/export/runnerup_export_to_directory_3.jpg)
+
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/export/runnerup_export_to_directory_4.jpg)

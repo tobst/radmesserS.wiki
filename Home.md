@@ -11,7 +11,7 @@
 
 ## Deutsch
 * [Aufbau und Funktion](https://github.com/tobst/radmesserS/wiki/Aufbau-und-Funktion-(de))
-* [Einrichtung des RadmesserS](https://github.com/tobst/radmesserS/wiki/Einrichtung-(de))
+* [Einrichtung](https://github.com/tobst/radmesserS/wiki/Einrichtung-(de))
 * [Messungen aufnehmen](https://github.com/tobst/radmesserS/wiki/Aufnehmen-(de))
 * [Auswertung](https://github.com/tobst/radmesserS/wiki/Auswertung-der-Daten-(de))
   * [GPX Lab](https://github.com/tobst/radmesserS/wiki/GPXLab-(de))

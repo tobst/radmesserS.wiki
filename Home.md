@@ -24,4 +24,4 @@ FIXME Bilder einfügen
 ## Images/Bilder
 ![](https://github.com/tobst/radmesserS/blob/master/images/device/device_case_1.jpg)
 ![](https://github.com/tobst/radmesserS/blob/master/images/device/device_internals.jpg)
-![](https://github.com/tobst/radmesserS/blob/master/images/mouting_0.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/mounting_0.jpg)

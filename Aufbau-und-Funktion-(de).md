@@ -13,5 +13,9 @@ Akku hat eine Kapazität von 1,1 Ah. Das interne Ladegerät 1 A. Wenn das verwen
 
 Beim Laden leuchtet eine rote LED im Gehäuse. Das Gerät ist geladen, sobald die grüne LED leuchtet; da jedoch das Gehäuse selbst rot ist, sieht das dann eher aus, wie ein schach leuchtendes rot. Alternativ kann man das Grün etwas am USB-Port leuchten sehen.
 
+## Bilder
 ![](https://github.com/tobst/radmesserS/blob/master/images/device/device_case_1.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/device/device_case_2.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/device/device_case_3.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/device/device_case_4.jpg)
 ![](https://github.com/tobst/radmesserS/blob/master/images/device/device_internals.jpg)

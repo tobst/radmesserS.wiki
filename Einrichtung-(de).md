@@ -7,7 +7,11 @@ Mit der App [BLE Scanner](https://play.google.com/store/apps/details?id=com.macd
 
   * Connect drücken beim "Polar H7 xxxxxx"-Gerät -> Ganz unten "Custom Service" öffnen -> Bei "Custom Characteristic" auf das "W" drücken. Wert in Zentimetern eingeben und OK drücken. Der Wert ist nun im Radmesser eingespeichert und die App kann wieder deinstalliert werden.
 
-{{gallery>:verkehr:projekte:abstandsmesser?ble_scanner_*.jpg&lightbox&noshowname}}
+[](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_1.jpg)
+[](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_2.jpg)
+[](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_3.jpg)
+[](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_4.jpg)
+[](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_5.jpg)
 
 ## Befestigung am Fahrrad
 

@@ -25,7 +25,7 @@ FIXME Höhe sollte auch relevant sein bei der Montage, damit die Karroserie ausg
 
 FIXME Ausrichtung möglichst waagerecht? FIXME
 
-![](https://github.com/tobst/radmesserS/blob/master/images/mouting_0.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/mounting_0.jpg)
 
 ## RunnerUp konfigurieren
 

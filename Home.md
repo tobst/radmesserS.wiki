@@ -1,8 +1,5 @@
 # Home
 
-FIXME Bilder einfügen
-
-
 ## English
 * [Aufbau und Funktion]
 * [Setup]

@@ -15,7 +15,7 @@ Beim Laden leuchtet eine rote LED im Gehäuse. Das Gerät ist geladen, sobald di
 
 ## Bilder
 ![](https://github.com/tobst/radmesserS/blob/master/images/device/device_case_1.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/device/device_internals.jpg)
 ![](https://github.com/tobst/radmesserS/blob/master/images/device/device_case_2.jpg)
 ![](https://github.com/tobst/radmesserS/blob/master/images/device/device_case_3.jpg)
 ![](https://github.com/tobst/radmesserS/blob/master/images/device/device_case_4.jpg)
-![](https://github.com/tobst/radmesserS/blob/master/images/device/device_internals.jpg)

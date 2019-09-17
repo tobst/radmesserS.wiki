@@ -12,3 +12,6 @@ Der Sensor misst im Betrieb in jeder Sekunde so schnell und so oft wie möglich 
 Akku hat eine Kapazität von 1,1 Ah. Das interne Ladegerät 1 A. Wenn das verwendete externe Ladegerät 1 A liefert, sollte der Akku des Abstandsmessers in ca. 1 h geladen sein.
 
 Beim Laden leuchtet eine rote LED im Gehäuse. Das Gerät ist geladen, sobald die grüne LED leuchtet; da jedoch das Gehäuse selbst rot ist, sieht das dann eher aus, wie ein schach leuchtendes rot. Alternativ kann man das Grün etwas am USB-Port leuchten sehen.
+
+![](https://github.com/tobst/radmesserS/blob/master/images/device/device_case_1.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/device/device_internals.jpg)

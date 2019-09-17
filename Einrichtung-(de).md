@@ -7,11 +7,11 @@ Mit der App [BLE Scanner](https://play.google.com/store/apps/details?id=com.macd
 
   * Connect drücken beim "Polar H7 xxxxxx"-Gerät -> Ganz unten "Custom Service" öffnen -> Bei "Custom Characteristic" auf das "W" drücken. Wert in Zentimetern eingeben und OK drücken. Der Wert ist nun im Radmesser eingespeichert und die App kann wieder deinstalliert werden.
 
-![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_1.jpg)
-![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_2.jpg)
-![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_3.jpg)
-![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_4.jpg)
-![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_5.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_1_800x800.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_2_800x800.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_3_800x800.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_4_800x800.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/blescanner/ble_scanner_5_800x800.jpg)
 
 ## Befestigung am Fahrrad
 
@@ -25,7 +25,7 @@ FIXME Höhe sollte auch relevant sein bei der Montage, damit die Karroserie ausg
 
 FIXME Ausrichtung möglichst waagerecht? FIXME
 
-![](https://github.com/tobst/radmesserS/blob/master/images/mounting_0.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/mounting_0_800x800.jpg)
 
 ## RunnerUp konfigurieren
 
@@ -38,16 +38,16 @@ Mit der App [RunnerUp](https://play.google.com/store/apps/details?id=org.runneru
 Bei Smartphones von Samsung darf nicht der Batterie-Sparmodus aktiviert sein, weil dann kein GPS verfügbar ist, sobald das Display länger als ein paar Minuten aus ist. Bei anderen Smartphones könnte das ähnlich sein.
 </WRAP>
 
-![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_1.jpg)
-![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_2.jpg)
-![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_3.jpg)
-![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_4.jpg)
-![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_5.jpg)
-![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_6.jpg)
-![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_7.jpg)
-![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_8.jpg)
-![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_9.jpg)
-![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_10.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_1_800x800.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_2_800x800.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_3_800x800.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_4_800x800.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_5_800x800.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_6_800x800.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_7_800x800.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_8_800x800.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_9_800x800.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/runnerup_10_800x800.jpg)
 
 ### Export der Daten
 
@@ -57,14 +57,14 @@ Alternativ lässt sich RunnerUp auch so konfigurieren, dass automatisch alle auf
 
 Zum Einrichten öffnet man die "Settings", drückt dann auf "Accounts" und drückt den "Connect"-Knopf rechts des kleinen Verzeichnis-Symbols an.
 
-![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/export/runnerup_export_to_directory_1.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/export/runnerup_export_to_directory_1_800x800.jpg)
 
 Dann wählt man das Zielverzeichnis aus und stellt als Format "GPX" ein.
 
-![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/export/runnerup_export_to_directory_2.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/export/runnerup_export_to_directory_2_800x800.jpg)
 
 Dann aktiviert man "Automatic Upload" und drückt dann "OK".
 
-![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/export/runnerup_export_to_directory_3.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/export/runnerup_export_to_directory_3_800x800.jpg)
 
-![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/export/runnerup_export_to_directory_4.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/screenshots/runnerup/export/runnerup_export_to_directory_4_800x800.jpg)

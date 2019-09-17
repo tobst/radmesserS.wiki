@@ -25,7 +25,7 @@ FIXME Höhe sollte auch relevant sein bei der Montage, damit die Karroserie ausg
 
 FIXME Ausrichtung möglichst waagerecht? FIXME
 
-Aktuell ist der Abstandsmesser etwas tiefer befestigt und liefert bessere Ergebnisse:\\ {{:verkehr:projekte:abstandsmesser:fahrrad_mit_radmessers.jpg?400|}}
+![](https://github.com/tobst/radmesserS/blob/master/images/mouting_0.jpg)
 
 ## RunnerUp konfigurieren
 

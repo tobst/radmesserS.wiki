@@ -1,9 +1,9 @@
 # Aufzeichnung der Daten
 
-* RadmesserS einschalten
-* RunnerUp starten
-* abwarten, dass sich RunnerUp mit dem RadmesserS verbindet
-* auf GPS-Fix warten
+* RadmesserS einschalten.
+* RunnerUp starten.
+* Abwarten, bis sich RunnerUp mit dem RadmesserS verbindet.
+* Auf GPS-Fix warten.
 * Aktivität starten.
 * Am Ende die Aktivität stoppen und das Ergebnis speichern.
 

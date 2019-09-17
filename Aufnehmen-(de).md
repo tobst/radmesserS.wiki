@@ -7,11 +7,10 @@
 * Aktivität starten.
 * Am Ende die Aktivität stoppen und das Ergebnis speichern.
 
-Siehe auch [Rohdaten](https://github.com/tobst/radmesserS/wiki/Rohdaten-(de)).
-
 ## Beispieldaten
 * GPX-Dateien, die man selbst auswerten kann, gibt es [hier](https://raw.githubusercontent.com/tobst/radmesserS/master/sampleData.gpx).
 * Daten von via Video validierten Überholvorgängen gibt es z. B. von Natenom, siehe [hier](https://wiki.natenom.de/verkehr/projekte/abstandsmesser/radmessers#a_natenoms_fahrten).
+* Siehe auch [Rohdaten](https://github.com/tobst/radmesserS/wiki/Rohdaten-(de)).
 
 ## Synchronisation der Zeiten
 Wenn die Synchronisation der Zeit auf Smartphone und Kamera nicht ganz passt, dann kann man sich auch eines Tricks bedienen: Zum Synchronisieren eine Uhr-App auf dem Smartphone starten und mit der Kamera filmen. Dann sieht man den Unterschied und kann diesen dann bei der Betrachtung der gpx-Daten einbeziehen.

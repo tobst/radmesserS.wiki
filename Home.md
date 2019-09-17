@@ -21,6 +21,7 @@ FIXME Bilder einfügen
 * [Was die Rohdaten enthalten](https://github.com/tobst/radmesserS/wiki/Rohdaten-(de))
 * [Bekannte Probleme](https://github.com/tobst/radmesserS/wiki/Bekannte-Probleme-(de))
 * [FAQ (oft gestellte Fragen)](https://github.com/tobst/radmesserS/wiki/FAQ-(de))
+* [Software flashen](https://github.com/tobst/radmesserS/wiki/Software-flashen-(de))
 
 ## Images/Bilder
 ![](https://github.com/tobst/radmesserS/blob/master/images/device/device_case_1_800x800.jpg)

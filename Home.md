@@ -22,6 +22,6 @@ FIXME Bilder einfügen
 * [FAQ (oft gestellte Fragen)](https://github.com/tobst/radmesserS/wiki/FAQ-(de))
 
 ## Images/Bilder
-![](https://github.com/tobst/radmesserS/blob/master/images/device/device_case_1.jpg)
-![](https://github.com/tobst/radmesserS/blob/master/images/device/device_internals.jpg)
-![](https://github.com/tobst/radmesserS/blob/master/images/mounting_0.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/device/device_case_1_800x800.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/device/device_internals_800x800.jpg)
+![](https://github.com/tobst/radmesserS/blob/master/images/mounting_0_800x800.jpg)

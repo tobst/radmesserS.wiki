@@ -1,7 +1,7 @@
 # Auswertung der Daten
 
 ## Daten am PC zusammenführen
-FIXME gpxlab anleitung, wie man es benutzt; auf Unterseite.
+[GPX Lab](https://github.com/tobst/radmesserS/wiki/GPXLab-(de))
 
 ## Diagramme erzeugen
 FIXME extra anleitung?

@@ -19,7 +19,7 @@ Beim Laden leuchtet eine rote LED im Gehäuse. Das Gerät ist geladen, sobald di
 ![](https://github.com/tobst/radmesserS/blob/master/images/device/device_case_2_800x800.jpg)
 ![](https://github.com/tobst/radmesserS/blob/master/images/device/device_case_3_800x800.jpg)
 ![](https://github.com/tobst/radmesserS/blob/master/images/device/device_case_4_800x800.jpg)
-![](https://github.com/tobst/radmesserS/blob/master/Pictures/radmesserS-Fritzing_ProtectionBoard.png)
 
 ## Verdrahtung
 ![](https://github.com/tobst/radmesserS/blob/master/images/device/radmessers-fritzing.png)
+![](https://github.com/tobst/radmesserS/blob/master/Pictures/radmesserS-Fritzing_ProtectionBoard.png)

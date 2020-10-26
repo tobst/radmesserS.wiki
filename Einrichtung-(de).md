@@ -1,3 +1,6 @@
+# Achtung: Veraltet
+Dieses Repository und dazugehörige Wiki werden nicht gepflegt. Das aktuelle Projekt eines Abstandmessgerätes ist der [OpenBikeSensor](https://github.com/Friends-of-OpenBikeSensor). 
+
 # Einrichtung
 Damit die Daten später gut zusammengeführt werden können, sollten die Uhren der Kamera und des Smartphones möglichst genau eingestellt sein oder zumindest gleich. Bei guter Ortskenntnis und einer Software, die die gemessenen Abstandswerte auf einer Karte darstellt, ist die Uhrzeit nicht so wichtig.
 
